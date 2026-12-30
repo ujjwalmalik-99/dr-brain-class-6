@@ -1,0 +1,160 @@
+# Dr Brain School, class 6
+
+This file is written for an AI that adds or changes content. Read it completely before you change anything. People may read it too.
+
+Everything a child of class 6 learns in the app "Dr Brain School" lies in this repository: subjects, topics, main points, questions, and the design of the page on which a question stands. The app brings nothing of its own. **What lies here is what the child sees**, without a new version of the app. The other classes have repositories of their own.
+
+## The way from here to the phone
+
+1. You change files in the branch `main`.
+2. GitHub runs `tools/build.py`. It checks everything: valid files, numbers without a gap, pictures that are there.
+3. Only when nothing is wrong, the finished files go into the branch `live`. **Never touch `live` by hand.** When something is wrong, the children keep the last good state, and the tab *Actions* says in which file and line the mistake is.
+4. At every start the app asks for one tiny file (`check.json`). Only when something changed it fetches the new files, one after the other, and only of levels that are open for this child. They stay on the phone and work without internet.
+
+**Before you say that you are done, run `python tools/build.py --check`.** It needs only Python. Repair every line with `FAULT`. A `note` is advice.
+
+## The tree
+
+```
+class.json                          {"class": 6}                 never change it
+layouts/mcq.html                    the page on which every question of this class stands. Its design is only for class 6
+subjects/
+  01-speak/                         one folder for each subject, 01, 02, 03 ... is the order in the app
+    subject.json                    name, colour and icon of the subject
+    001-hello-and-goodbye/          one folder for each topic, 001, 002, 003 ... is the way the child goes
+      topic.json                    the title in English and Hindi
+      01.json ... 16.json           the main points: what is taught, a longer explanation, and the questions
+      img/                          pictures of this topic
+tools/build.py                      the check. Do not change it
+```
+
+Only the number at the beginning of a folder counts, the words after it are for the reader: small English letters, digits and `-`.
+
+## The three rules of the numbers
+
+The app remembers a child's work by numbers: "topic 4, main point 7, question 2 was wrong".
+
+1. **A number never gets another meaning.** Do not renumber, do not sort anew, do not put anything in between. New topics get the next free number at the end, new main points and questions too.
+2. **Never delete** a topic, a main point or a question. Improve it in its place.
+3. **No gaps**: 1, 2, 3 ... up to the last one.
+
+If all topics of a subject are replaced by completely different ones, change `"series"` in its `subject.json` to the id with the number of the class, for example `"word6"`, after that `"word61"`. Then the children of this class begin the subject anew.
+
+## A new subject
+
+Make the folder `subjects/05-colours/` with `subject.json` and at least one topic. It appears in the app at the next start.
+
+```json
+{
+  "id": "colours",
+  "title": "Colours",
+  "hindi": "रंग",
+  "about": "Red, blue, green",
+  "icon": "star",
+  "colour": "#C2417C",
+  "art": "planet"
+}
+```
+
+| Name | Needed | Meaning |
+|---|---|---|
+| `id` | yes | 2 to 12 small English letters. **Never change it afterwards** |
+| `title` | yes | the name in the app, at most 28 letters |
+| `icon` | yes | `book pen voice leaf flask globe bolt star board bell clock music camera pin shield flame crown key smile game school` |
+| `colour` | yes | a strong colour: white writing must be readable on it |
+| `hindi`, `about` | no | name in Hindi; a short line about it |
+| `art` | no | which world is drawn behind it: `bubble pencil book planet` |
+| `series` | no | see the rules of the numbers |
+
+## A topic
+
+`topic.json`: `{ "title": "Fruits", "hindi": "फल" }`
+
+A complete topic has **16 main points** (`01.json` to `16.json`), then it fills ten levels of the game. Fewer are possible.
+
+A main point is **one** small thing to learn, for example one word:
+
+```json
+{
+  "learn": [{"do": ["आज का शब्द", "The word of today"]}, 700, {"big": "mango"}, 600, {"mean": "आम"}, 700, {"text": "I like mangoes."}, 500, {"mean": "मुझे आम पसंद हैं।"}],
+  "more": [{"do": ["ऐसे याद रखो", "Remember it like this"]}, 700, {"big": "mango"}, 450, {"text": ["यह फलों का राजा है, पीला और मीठा।", "It is the king of fruits, yellow and sweet."]}],
+  "q": [
+    {"n": 1, "ask": [{"do": ["तस्वीर देखो", "Look at the picture"]}, 700, {"big": ["ये आम है। इसको इंग्लिश में क्या कहते हैं?", "What is this fruit called in English?"]}], "img": "mango.svg", "yes": "mango", "no": ["apple", "banana", "grapes"], "level": 1},
+    {"n": 2, "ask": [{"do": ["इसका मतलब चुनो", "Choose the meaning"]}, 700, {"big": "mango"}], "yes": "आम", "no": ["सेब", "केला", "अंगूर"], "level": 1},
+    {"n": 3, "ask": [{"do": ["खाली जगह भरो", "Fill the gap"]}, 700, {"big": "The ____ is yellow and sweet."}], "yes": "mango", "no": ["door", "chair", "shoe"], "level": 2},
+    {"n": 4, "ask": [{"do": ["पहेली बूझो", "Solve the riddle"]}, 700, {"big": ["गर्मी में आता है, फलों का राजा कहलाता है।", "It comes in summer and is called the king of fruits."]}], "yes": "mango", "no": ["orange", "guava", "banana"], "level": 2},
+    {"n": 5, "ask": [{"do": ["वाक्य बनाओ", "Build the sentence"]}, 700, {"big": "मुझे आम पसंद हैं।"}], "yes": "I like mangoes.", "no": [], "tiles": ["mangoes", "I", "like", "we", "is"], "level": 3}
+  ]
+}
+```
+
+- **`learn`**: what the eagle teaches in the game. **`more`**: the longer explanation, for a child who did not understand it. **`q`**: 5 to 11 questions, one in every line.
+- `learn`, `more` and `ask` are lists of **parts**. The same list makes the page and the voice:
+
+| Part | Meaning |
+|---|---|
+| `do` | the heading: what has to be done |
+| `big` | the real thing, large. `learn` and every `ask` have exactly one |
+| `mean` | what it means |
+| `text` | an ordinary line |
+| `say` | is only spoken, never shown |
+| a number | how many thousandths of a second the voice is silent here, 100 to 5000 |
+
+- A text is either one string or two: `["Hindi", "English"]`. The voice always reads the first one.
+
+### A question
+
+| Name | Needed | Meaning |
+|---|---|---|
+| `n` | yes | the number, see above |
+| `ask` | yes | the parts of the question |
+| `yes` | yes | the one right answer |
+| `no` | yes | up to 3 wrong answers. For class 6 use 3 |
+| `level` | please | 1 easy, 2 normal, 3 hard. The app begins with the easy ones and asks a harder one when the child comes back to the point |
+| `img` | no | a picture out of `img/` of this topic: `webp`, `png`, `jpg` or `svg`, at most 200 KB. `img` can also stand beside `learn`: then the picture is shown when the point is taught |
+| `tiles` | no | the child builds the sentence `yes` itself out of these words. Two or three of them do not belong there. `no` is then empty: `[]`. The app draws such a question itself, without the layout |
+| `layout` | no | another page than `mcq`, see below |
+
+### What helps a child of class 6 to learn
+
+- The child is about 11 or 12 years old and its mother tongue is Hindi. An English sentence has **at most 14 words**, a Hindi one at most 20.
+- Every question asks for **the same main point** in another way: the meaning, the other direction, a picture, a gap, a riddle, a sentence to build. What a child did not know comes again after some days with another one of them, until it knows it. So all of them must be good.
+- The right answer is certainly right and the only right one. Wrong answers are of the same kind (a fruit beside fruits), but never a second right one, never a trap.
+- One picture shows one thing, large, without writing on it. Draw it yourself or use only pictures that everybody may use.
+- Say it friendly. Nothing about fear, violence, religion against religion, or money. Nothing copied from schoolbooks or websites: write it in your own words.
+
+## The design of the question page
+
+`layouts/mcq.html` is only HTML and CSS and is only for class 6. You are completely free in it: where the picture is, how the answers look, colours, shapes, movement. **No scripts, nothing from the internet.** The app fills it in and does everything else (voice, touch, right and wrong, points).
+
+| Write | The app does |
+|---|---|
+| `data-show="do"`, `"big"`, `"mean"`, `"text"` | puts this part of the question in. What a question does not have is hidden |
+| `<img data-show="img">` | the picture of the question |
+| `data-say` | a touch on it reads the question aloud once more |
+| `data-answer` on **one** element | is repeated for every answer, and a touch on it answers |
+| `data-show="answer"` inside of it | the text of the answer |
+| `data-show="number"` inside of it | 1, 2, 3, 4; `"letter"`: A, B, C, D |
+
+Classes that the app sets, for your CSS:
+
+| Class | When |
+|---|---|
+| `body.told` | the child has answered |
+| `[data-answer].right`, `.wrong`, `.rest` | after the answer: the right one, the wrong one that was chosen, all others |
+| `body.has-img`, `body.has-mean`, `body.has-text` | the question has it |
+| `body.short` | all answers are short: they fit two in a row |
+| `body.of-2`, `.of-3`, `.of-4` | how many answers there are |
+| `body.dark` | the child uses the dark look |
+
+Colours: `var(--hue)` the subject, `var(--deep)` the same darker, `var(--pale)` very light, `var(--slab)` cards, `var(--ink)` writing, `var(--mute)` small writing, `var(--right)`, `var(--wrong)`, and `var(--a)` to `var(--d)`, four friendly colours. `var(--big)` and `var(--answer)` are sizes that fit to the length of the text. The page is as wide as the phone (320 to 430 px) and as high as it needs to be. A thing to touch is at least 56 px high.
+
+For a special kind of question make a second page, for example `layouts/two-pictures.html`, and write `"layout": "two-pictures"` in the question.
+
+## Working in steps
+
+1. Read `subject.json` of the subject and the last two topics, so that yours fits to them.
+2. Write `topic.json`, then the 16 main points as a list, then `learn`, `more` and the questions of each.
+3. `python tools/build.py --check`, repair, repeat until it says "Everything is right".
+4. Read ten questions like a child of class 6: is there only one right answer? Is every word known?
+5. One change, one commit, with a sentence that says what is new.

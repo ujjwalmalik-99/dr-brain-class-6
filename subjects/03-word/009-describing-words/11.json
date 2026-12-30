@@ -1,0 +1,11 @@
+{
+  "learn": [{"do": ["आज का शब्द", "The word of today"]}, 700, {"big": "clean"}, 600, {"mean": "साफ़"}, 700, {"text": "Keep your room clean."}, 500, {"mean": "अपना कमरा साफ़ रखो।"}],
+  "more": [{"do": ["ऐसे याद रखो", "Remember it like this"]}, 700, {"big": "clean"}, 450, {"mean": "साफ़"}, 450, {"text": ["हाथ धोकर देखो, अब वे ऐसे हैं।", "Wash your hands and look: now they are."]}, 450, {"text": ["नहाने के बाद हम और झाड़ू के बाद कमरा ऐसा होता है।", "You are like this after a bath."]}, 450, {"big": "Keep your room clean."}, 450, {"mean": "अपना कमरा साफ़ रखो।"}],
+  "q": [
+    {"n": 1, "ask": [{"do": ["इसका मतलब चुनो", "Choose the meaning"]}, 700, {"big": "clean"}], "yes": "साफ़", "no": ["गंदा", "पुराना या बूढ़ा", "धीमा"]},
+    {"n": 2, "ask": [{"do": ["इंग्लिश का शब्द चुनो", "Choose the English word"]}, 700, {"big": "साफ़"}], "yes": "clean", "no": ["brave", "tall", "small"]},
+    {"n": 3, "ask": [{"do": ["पहेली बूझो", "Solve the riddle"]}, 700, {"big": ["नहाने के बाद हम और झाड़ू के बाद कमरा ऐसा होता है।", "You are like this after a bath."]}], "yes": "clean", "no": ["sad", "slow", "hot"]},
+    {"n": 4, "ask": [{"do": ["खाली जगह भरो", "Fill the gap"]}, 700, {"big": "Keep your room ____."}, 600, {"mean": "अपना कमरा साफ़ रखो।"}], "yes": "clean", "no": ["tall", "slow", "strong"]},
+    {"n": 5, "ask": [{"do": ["पूरे वाक्य का मतलब चुनो", "Choose what the sentence means"]}, 700, {"big": "Keep your room clean."}], "yes": "अपना कमरा साफ़ रखो।", "no": ["मैं आज खुश हूँ।", "यह एक पुराना घर है।", "हाथी एक बड़ा जानवर है।"]}
+  ]
+}

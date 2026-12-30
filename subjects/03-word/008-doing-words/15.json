@@ -1,0 +1,11 @@
+{
+  "learn": [{"do": ["आज का शब्द", "The word of today"]}, 700, {"big": "give"}, 600, {"mean": "देना"}, 700, {"text": "Give me your hand."}, 500, {"mean": "मुझे अपना हाथ दो।"}],
+  "more": [{"do": ["ऐसे याद रखो", "Remember it like this"]}, 700, {"big": "give"}, 450, {"mean": "देना"}, 450, {"text": ["take इसका उलटा है।", "It is the opposite of take."]}, 450, {"text": ["जन्मदिन पर हम दोस्त के साथ तोहफ़े का यही करते हैं।", "You do this with a present on a friend's birthday."]}, 450, {"big": "Give me your hand."}, 450, {"mean": "मुझे अपना हाथ दो।"}],
+  "q": [
+    {"n": 1, "ask": [{"do": ["इसका मतलब चुनो", "Choose the meaning"]}, 700, {"big": "give"}], "yes": "देना", "no": ["लिखना", "चलना", "पीना"]},
+    {"n": 2, "ask": [{"do": ["इंग्लिश का शब्द चुनो", "Choose the English word"]}, 700, {"big": "देना"}], "yes": "give", "no": ["write", "eat", "drink"]},
+    {"n": 3, "ask": [{"do": ["पहेली बूझो", "Solve the riddle"]}, 700, {"big": ["जन्मदिन पर हम दोस्त के साथ तोहफ़े का यही करते हैं।", "You do this with a present on a friend's birthday."]}], "yes": "give", "no": ["write", "sleep", "walk"]},
+    {"n": 4, "ask": [{"do": ["खाली जगह भरो", "Fill the gap"]}, 700, {"big": "____ me your hand."}, 600, {"mean": "मुझे अपना हाथ दो।"}], "yes": "give", "no": ["write", "drink", "sing"]},
+    {"n": 5, "ask": [{"do": ["पूरे वाक्य का मतलब चुनो", "Choose what the sentence means"]}, 700, {"big": "Give me your hand."}], "yes": "मुझे अपना हाथ दो।", "no": ["कृपया दरवाज़ा खोलो।", "छोटे बच्चे बहुत सोते हैं।", "मैं हर रात एक कहानी पढ़ता हूँ।"]}
+  ]
+}

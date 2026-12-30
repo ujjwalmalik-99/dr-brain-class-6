@@ -1,0 +1,11 @@
+{
+  "learn": [{"do": ["आज का शब्द", "The word of today"]}, 700, {"big": "paper"}, 600, {"mean": "काग़ज़"}, 700, {"text": "Fold the paper in half."}, 500, {"mean": "काग़ज़ को आधा मोड़ो।"}],
+  "more": [{"do": ["ऐसे याद रखो", "Remember it like this"]}, 700, {"big": "paper"}, 450, {"mean": "काग़ज़"}, 450, {"text": ["यह पेड़ से बनता है, इसलिए बर्बाद मत करो।", "It comes from trees, so do not waste it."]}, 450, {"text": ["इससे नाव और हवाई जहाज़ बनाते हैं।", "You fold boats and planes from it."]}, 450, {"big": "Fold the paper in half."}, 450, {"mean": "काग़ज़ को आधा मोड़ो।"}],
+  "q": [
+    {"n": 1, "ask": [{"do": ["इसका मतलब चुनो", "Choose the meaning"]}, 700, {"big": "paper"}], "yes": "काग़ज़", "no": ["छतरी", "बोतल", "पैसा"]},
+    {"n": 2, "ask": [{"do": ["इंग्लिश का शब्द चुनो", "Choose the English word"]}, 700, {"big": "काग़ज़"}], "yes": "paper", "no": ["school", "toy", "umbrella"]},
+    {"n": 3, "ask": [{"do": ["पहेली बूझो", "Solve the riddle"]}, 700, {"big": ["इससे नाव और हवाई जहाज़ बनाते हैं।", "You fold boats and planes from it."]}], "yes": "paper", "no": ["bag", "shirt", "shoe"]},
+    {"n": 4, "ask": [{"do": ["खाली जगह भरो", "Fill the gap"]}, 700, {"big": "Fold the ____ in half."}, 600, {"mean": "काग़ज़ को आधा मोड़ो।"}], "yes": "paper", "no": ["money", "bottle", "umbrella"]},
+    {"n": 5, "ask": [{"do": ["पूरे वाक्य का मतलब चुनो", "Choose what the sentence means"]}, 700, {"big": "Fold the paper in half."}], "yes": "काग़ज़ को आधा मोड़ो।", "no": ["घड़ी में पाँच बजे हैं।", "यह किताब पढ़ो।", "किताब मेज़ पर है।"]}
+  ]
+}
