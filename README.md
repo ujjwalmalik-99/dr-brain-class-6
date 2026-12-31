@@ -1,4 +1,4 @@
-# Dr Brain School, class 6
+# Dr Brain School, class 6, Uttar Pradesh
 
 This file is written for an AI that adds or changes content. Read it completely before you change anything. People may read it too.
 
@@ -9,14 +9,14 @@ Everything a child of class 6 learns in the app "Dr Brain School" lies in this r
 1. You change files in the branch `main`.
 2. GitHub runs `tools/build.py`. It checks everything: valid files, numbers without a gap, pictures that are there.
 3. Only when nothing is wrong, the finished files go into the branch `live`. **Never touch `live` by hand.** When something is wrong, the children keep the last good state, and the tab *Actions* says in which file and line the mistake is.
-4. At every start the app asks for one tiny file (`check.json`). Only when something changed it fetches the new files, one after the other, and only of levels that are open for this child. They stay on the phone and work without internet.
+4. At every start the app asks for one tiny file (`check.json`). Only when something changed it fetches the new files, one after the other, and only of levels that are open for this child. They stay on the phone and work without internet. What was not opened for 7 days is removed from the phone and comes again when the child opens it.
 
 **Before you say that you are done, run `python tools/build.py --check`.** It needs only Python. Repair every line with `FAULT`. A `note` is advice.
 
 ## The tree
 
 ```
-class.json                          {"class": 6}                 never change it
+class.json                          {"class": 6, "state": "UP"}  only for another state, see below
 layouts/mcq.html                    the page on which every question of this class stands. Its design is only for class 6
 subjects/
   01-speak/                         one folder for each subject, 01, 02, 03 ... is the order in the app
@@ -29,6 +29,18 @@ tools/build.py                      the check. Do not change it
 ```
 
 Only the number at the beginning of a folder counts, the words after it are for the reader: small English letters, digits and `-`.
+
+## Which state
+
+Every state of India has a syllabus of its own. **This repository is the syllabus of Uttar Pradesh**, `"state": "UP"` in `class.json`. The app shows a child the lessons of the state in which its school lies.
+
+The lessons of another state get a repository of their own:
+
+1. Copy this repository and name it `dr-brain-class-6-` and the two small letters of the state: `dr-brain-class-6-rj` for Rajasthan, `dr-brain-class-6-mh` for Maharashtra.
+2. Write the state into `class.json`: `{"class": 6, "state": "RJ"}`, and into the first lines of this file.
+3. Change the lessons. When the topics of a subject are not the same any more, give it another number in `"series"` of its `subject.json`, for example `"english68"`: a child that moves from one state to the other then begins this subject anew instead of mixing both.
+
+The letters: `AP AR AS BR CG GA GJ HR HP JH KA KL MP MH MN ML MZ NL OD PB RJ SK TN TS TR UP UK WB AN CH DH DL JK LA LD PY`. As long as a state has no repository for a class, its children get the lessons of Uttar Pradesh.
 
 ## The three rules of the numbers
 
