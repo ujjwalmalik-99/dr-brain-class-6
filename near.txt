@@ -1,0 +1,591 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+abduct: impress, seize
+abide: conventional, devise, enforcement, ideology, irregular, obsolete, peculiar, procedure, regulate, trend, violate
+abnormal: defective, irregular
+abrupt: accelerate, agile, efficient, impulse, intense, intensify, perishable, precise, sensitive, swift, urgency, vitality
+abundant: adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+abuse: adversity, contaminate, disgusting, filthy, nasty, offensive, resent
+accelerate: abrupt, agile, efficient, impulse, intense, intensify, modify, perishable, precise, sensitive, swift, urgency, vitality
+accommodate: adapt, comply, oblige, orient, reconcile
+accomplishment: acquisition, breakthrough, captivate, champion, prevail, successful
+accumulate: compile, evolve, inactive
+acknowledge: appreciate, concede, sustain
+acquisition: accomplishment
+adapt: accommodate, orient
+adequate: competent, sufficient
+adorable: abundant, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, fabulous, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, radiant, revere, sufficient, superb, tragic, urgent
+adore: abundant, adorable, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+adversity: abuse, contaminate, disgusting, filthy, nasty, offensive, resent
+advocate: assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, propose, quote, relevant, represent, summarize, trivial, urge
+affectionate: tender
+aggravate: degrade, modify
+aggressive: hostile
+agile: abrupt, accelerate, efficient, impulse, intense, intensify, perishable, precise, sensitive, swift, urgency, vitality
+aid: facilitate
+allege: assert, plead
+allegiance: authentic, dedication, essence, frank, integrity, sincerity
+allocate: allot, ration
+allot: allocate, appropriate
+amaze: amazement, astonish, astonishing, bewilder, exclaim, perplex, remarkable, tremendous
+amazement: amaze, astonish, astonishing, exclaim, remarkable, tremendous
+ambitious: determined
+ample: abundant, adorable, adore, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+amplify: intensify, intuition
+anaemia: deficiency, needy, perfection, scarcity
+anticipate: assume, occur, presume, speculate
+anticipation: incredible, optimistic, reliable
+apparent: evident, superficial
+appeal: captivate, enchant, fascinate, plead, quest
+appliance: burglar, convenience, demolish, dwell
+appreciate: acknowledge, dignity, glorious, glory, prestige, realize, revere, tribute
+appropriate: allot, assume, seize
+approval: assume, assumption, concede, consent, presume
+aptitude: brilliant, comprehend, cunning, enlighten, insight, logical, morality, prudence, sophisticated
+arid: abundant, adorable, adore, ample, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+arrogant: modest, vanity
+aspiration: aspire, inspiration, longing, voluntary, yearning
+aspire: aspiration, longing, voluntary, yearning
+assert: advocate, allege, assumption, comply, comprehend, comprehension, conduct, contradiction, convey, deport, elaborate, emphasize, empower, encouragement, endorse, endurance, exaggeration, immunity, imply, mighty, nutritious, possibility, privacy, quote, recollect, reinforce, relevant, represent, resilience, robust, strengthen, summarize, trivial, urge, verify, vigorous
+assume: anticipate, appropriate, approval, assumption, concede, consent, presume, seize
+assumption: advocate, approval, assert, assume, comply, comprehend, concede, consent, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, presume, privacy, quote, relevant, represent, summarize, trivial, urge
+astonish: amaze, amazement, astonishing, exclaim, remarkable, tremendous
+astonishing: amaze, amazement, astonish, exclaim, impressive, remarkable, tremendous
+atrocity: brutal, evil, oppress, ruthless, savage, scoundrel, tyranny, tyrant
+attain: summit
+authentic: allegiance, essence, frank, integrity, reliable, sincerity
+authorize: charge, empower
+awkward: exotic, extraordinary, peculiar
+betrayal: deceive, deception, fraud, hypocrisy, treacherous, treason
+bewilder: amaze, perplex, upset
+bias: prejudice
+biased: partial
+bliss: abundant, adorable, adore, ample, arid, brilliant, catastrophe, considerable, delicate, delight, delighted, epic, excessive, exclaim, feeble, filthy, intense, massive, maximum, moderate, outnumber, overjoyed, overweight, prosperity, prosperous, rejoice, revere, sufficient, tragic, urgent
+blunder: exploitation, offence, refute, violate
+breakthrough: accomplishment, captivate, champion, detect, expedition, prevail, quest, successful
+brilliant: abundant, adorable, adore, ample, aptitude, arid, bliss, catastrophe, comprehend, considerable, cunning, delicate, delighted, enlighten, epic, excessive, feeble, filthy, glorious, impressive, insight, intense, logical, massive, maximum, moderate, morality, outnumber, overweight, prudence, revere, sophisticated, sufficient, superb, tragic, urgent, vivid
+brutal: atrocity, evil, intense, oppress, ruthless, savage, scoundrel, tyranny, tyrant, vicious
+bully: critical, delicate, feeble, intimidate, keen, malnutrition, tough
+burglar: appliance, demolish, dwell, ransack
+calmness: serenity, soothe, tranquil, tranquillity
+captivate: accomplishment, appeal, breakthrough, champion, enchant, fascinate, prevail, successful
+casual: irregular, occasional
+catastrophe: abundant, adorable, adore, ample, arid, bliss, brilliant, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragedy, tragic, urgent
+caution: precaution
+chamber: considerable, enterprise, feat, gigantic, major, massive, menace, prolong, reservoir, supreme, tremendous
+champion: accomplishment, breakthrough, captivate, endorse, prevail, successful
+charge: authorize, discount, empower, invaluable, modify, overwhelm, upset
+circulate: disperse, displace, mobilize, revolve
+cling: grasp
+coincide: occur
+commence: embark, initial, initiate, initiative, trigger
+compact: contract
+compassion: gracious, mercy, pathetic, pity
+compel: enforce, implement, involve, oblige
+compensate: modify
+competent: adequate, effective, efficient
+compile: accumulate
+comply: accommodate, advocate, assert, assumption, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, oblige, possibility, privacy, quote, relevant, represent, summarize, trivial, urge
+comprehend: advocate, aptitude, assert, assumption, brilliant, comply, contradiction, convey, cunning, divine, elaborate, emphasize, encouragement, endorse, enlighten, exaggeration, grasp, imply, insight, logical, morality, possibility, privacy, prudence, quote, relevant, represent, sophisticated, summarize, trivial, urge
+comprehension: assert, emphasize, empower, endurance, immunity, mighty, nutritious, recollect, reinforce, resilience, robust, strengthen, urge, vigorous
+compromise: endanger, peril
+concede: acknowledge, approval, assume, assumption, consent, presume, yield
+condensation: contraction
+condense: contract, intensify, modify
+conduct: assert, convey, deport, execute, transmit
+confirm: justify, strengthen, sustain, verify
+confiscate: seize
+consent: approval, assume, assumption, concede, presume, yield
+considerable: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, chamber, delicate, delighted, enterprise, epic, excessive, feat, feeble, filthy, gigantic, intense, major, massive, maximum, menace, moderate, outnumber, overweight, prolong, reservoir, revere, significant, sufficient, supreme, tragic, tremendous, urgent
+consist: dwell
+constant: perpetual
+consume: deadline, devour, endless, eternity, exhaust, terminate
+contagious: infectious
+contaminate: abuse, adversity, disgusting, filthy, modify, nasty, offensive, resent
+contemplate: meditate, ponder, reflect, speculate
+contempt: watchful
+contest: dispute
+contract: compact, condense, diminish, modify
+contraction: condensation
+contradiction: advocate, assert, assumption, comply, comprehend, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, quote, relevant, represent, summarize, trivial, urge
+contrast: distinguish
+contribute: modify
+contrive: devise
+controversial: dispute, invasion, resolve
+convenience: appliance
+convenient: spacious
+conventional: abide, devise, enforcement, ideology, irregular, obsolete, peculiar, procedure, regulate, trend, violate
+convey: advocate, assert, assumption, comply, comprehend, conduct, contradiction, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, quote, relevant, represent, retrieve, summarize, transmit, trivial, urge
+cope: grapple, ordeal
+corrupt: modify
+courageous: desperate, discourage, encouragement, heroism, morale, valour
+critical: bully, crucial, delicate, desperate, feeble, malnutrition, vital
+crucial: critical, equip, exclusive, insignificant, major, occasion, prominent, significant, urgent, vital
+crude: distinct, evident, primitive, refine, sacred, vague, vivid
+cunning: aptitude, brilliant, comprehend, enlighten, insight, logical, morality, prudence, sophisticated
+deadline: consume, endless, eternity, terminate
+deceive: betrayal, deception, fraud, hoax, hypocrisy, treacherous
+deception: betrayal, deceive, fraud, hypocrisy, illusion, treacherous
+dedication: allegiance
+defective: abnormal
+deficiency: anaemia, needy, perfection, scarcity
+definite: distinct
+defy: summon
+degrade: aggravate, disgrace
+delicate: abundant, adorable, adore, ample, arid, bliss, brilliant, bully, catastrophe, considerable, critical, delighted, epic, excessive, feeble, filthy, intense, malnutrition, massive, maximum, moderate, outnumber, overweight, revere, sensitive, sufficient, tender, tragic, urgent
+delight: bliss, delighted, enchant, exclaim, overjoyed, prosperity, prosperous, rejoice
+delighted: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delight, epic, excessive, exclaim, feeble, filthy, intense, massive, maximum, moderate, outnumber, overjoyed, overweight, prosperity, prosperous, rejoice, revere, sufficient, tragic, urgent
+demolish: appliance, burglar, dwell
+depict: interpret, portray, represent
+deport: assert, conduct, exile
+deprive: famish
+desperate: courageous, critical
+detect: breakthrough, expedition, quest
+deteriorate: fatigue
+determined: ambitious
+devastate: overwhelm
+develop: elaborate, evolve, generate, modify, occur, refine, speculate
+devise: abide, contrive, conventional, enforcement, ideology, initiate, irregular, obsolete, peculiar, procedure, regulate, trend, violate
+devour: consume
+diagnose: immunity, infectious, recovery, tumour
+dignity: appreciate, glorious, glory, prestige, revere, tribute
+diligent: industrious
+diminish: contract, wither
+disastrous: fatal
+discard: impress, retire, surpass
+discontent: rebellious, restless
+discount: charge, disregard, invaluable
+discourage: courageous, encouragement, heroism, intimidate, morale, restrain, valour
+discussion: negotiation
+disgrace: degrade, mock, mockery, ridicule, sarcasm, scandal
+disgusting: abuse, adversity, contaminate, filthy, nasty, offensive, resent
+dispatch: execute, expedition
+disperse: circulate
+displace: circulate, elevate, evacuate, mobilize, retire, revolve, terminate, transmit, upset
+display: exhibit
+dispute: contest, controversial, invasion, resolve
+disregard: discount
+disrupt: interrupt
+distant: remote
+distinct: crude, definite, evident, refine, sacred, vague, vivid
+distinguish: contrast, identify, resolve
+distract: upset
+distress: inflict, lament, melancholy, suffering, tragedy, tragic, upset
+divine: comprehend, glorious, sacred
+dominant: supreme
+dominate: possess, prevail
+doubtful: suspicious, uncertain
+dreadful: horror, vicious
+dwell: appliance, burglar, consist, demolish, inhabit
+eagerness: harass, impatient, restless, zeal
+economical: efficient
+educated: literate
+effective: competent, efficient, impressive
+efficient: abrupt, accelerate, agile, competent, economical, effective, impulse, intense, intensify, perishable, precise, sensitive, swift, urgency, vitality
+elaborate: advocate, assert, assumption, comply, comprehend, contradiction, convey, develop, emphasize, encouragement, endorse, exaggeration, imply, involve, modify, possibility, privacy, quote, refine, relevant, represent, summarize, trivial, urge
+elegant: graceful, gracious
+elevate: displace, modify
+elevation: summit
+eligible: worthy
+eliminate: eradicate, evacuate, exhaust
+embark: commence, proceed
+emphasize: advocate, assert, assumption, comply, comprehend, comprehension, contradiction, convey, elaborate, empower, encouragement, endorse, endurance, exaggeration, immunity, imply, mighty, nutritious, possibility, privacy, quote, recollect, reinforce, relevant, represent, resilience, robust, strengthen, summarize, trivial, urge, vigorous
+empower: assert, authorize, charge, comprehension, emphasize, endurance, immunity, mighty, nutritious, recollect, reinforce, resilience, robust, strengthen, urge, vigorous
+enchant: appeal, captivate, delight, fascinate
+enclose: immerse, insert
+encouragement: advocate, assert, assumption, comply, comprehend, contradiction, convey, courageous, discourage, elaborate, emphasize, endorse, exaggeration, heroism, imply, morale, possibility, privacy, quote, relevant, represent, summarize, trivial, urge, valour
+endanger: compromise, hazardous, menace, peril, risky
+endeavour: enterprise, strive
+endless: consume, deadline, eternal, eternity, terminate
+endorse: advocate, assert, assumption, champion, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, exaggeration, imply, possibility, privacy, quote, relevant, represent, summarize, trivial, urge
+endurance: assert, comprehension, emphasize, empower, immunity, mighty, nutritious, recollect, reinforce, resilience, robust, strengthen, urge, vigorous
+enforce: compel, execute, implement, oblige
+enforcement: abide, conventional, devise, ideology, irregular, obsolete, peculiar, procedure, regulate, trend, violate
+enhance: intensify
+enlighten: aptitude, brilliant, comprehend, cunning, illuminate, insight, logical, morality, prudence, sophisticated
+enterprise: chamber, considerable, endeavour, feat, gigantic, initiative, major, massive, menace, prolong, reservoir, supreme, tremendous
+epic: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+equip: crucial, exclusive, insignificant, major, occasion, prominent, significant, urgent, vital
+eradicate: eliminate
+erupt: intensify
+essence: allegiance, authentic, frank, integrity, sincerity
+eternal: endless, perpetual
+eternity: consume, deadline, endless, terminate
+evacuate: displace, eliminate
+evident: apparent, crude, distinct, refine, sacred, vague, vivid
+evil: atrocity, brutal, oppress, ruthless, savage, scoundrel, tyranny, tyrant, vicious
+evolve: accumulate, develop, inactive
+exact: involve, precise
+exaggeration: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, imply, possibility, privacy, quote, relevant, represent, summarize, trivial, urge
+exceed: surpass
+excessive: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+exclaim: amaze, amazement, astonish, astonishing, bliss, delight, delighted, overjoyed, prosperity, prosperous, rejoice, remarkable, tremendous
+exclusive: crucial, equip, insignificant, major, occasion, prominent, significant, urgent, vital
+execute: conduct, dispatch, enforce, fatal, implement, interpret, mortal
+exhaust: consume, eliminate, fatigue
+exhibit: display, possess
+exile: deport
+exotic: awkward, extraordinary, peculiar, unusual
+expedition: breakthrough, detect, dispatch, quest
+exploit: feat
+exploitation: blunder, offence, refute
+extend: modify, prolong
+extraordinary: awkward, exotic, peculiar, remarkable, terrific, tremendous, unusual
+fabulous: adorable, incredible, radiant, superb
+facilitate: aid, horizontal, simplify, vertical
+famish: deprive, perish
+fare: proceed
+fascinate: appeal, captivate, enchant, seize
+fatal: disastrous, execute, inevitable, mortal
+fatigue: deteriorate, exhaust, retire
+feat: chamber, considerable, enterprise, exploit, gigantic, major, massive, menace, prolong, reservoir, supreme, tremendous
+feeble: abundant, adorable, adore, ample, arid, bliss, brilliant, bully, catastrophe, considerable, critical, delicate, delighted, epic, excessive, filthy, intense, malnutrition, massive, maximum, moderate, outnumber, overweight, revere, sufficient, tragic, urgent
+filthy: abundant, abuse, adorable, adore, adversity, ample, arid, bliss, brilliant, catastrophe, considerable, contaminate, delicate, delighted, disgusting, epic, excessive, feeble, intense, massive, maximum, moderate, nasty, offensive, outnumber, overweight, resent, revere, sufficient, tragic, urgent
+foster: nurture
+frank: allegiance, authentic, essence, integrity, relieve, sincerity
+fraud: betrayal, deceive, deception, hoax, hypocrisy, treacherous
+frustration: fury, irritated, upset
+fundamental: significant
+fury: frustration, irritated, upset
+generate: develop, liberate, yield
+gigantic: chamber, considerable, enterprise, feat, major, massive, menace, prolong, reservoir, supreme, tremendous
+glorify: modify
+glorious: appreciate, brilliant, dignity, divine, glory, impressive, prestige, revere, tribute
+glory: appreciate, dignity, glorious, prestige, rejoice, revere, tribute
+graceful: elegant, gracious
+gracious: compassion, elegant, graceful, mercy, pathetic, pity
+grapple: cope, seize
+grasp: cling, comprehend
+harass: eagerness, impatient, restless
+haunt: pursue
+hazardous: endanger, menace, peril, risky
+heroism: courageous, discourage, encouragement, morale, valour
+hinder: obstruct
+hoax: deceive, fraud
+horizontal: facilitate, simplify, vertical
+horror: dreadful, vicious
+hostile: aggressive
+humid: obscure, overcast
+hypocrisy: betrayal, deceive, deception, fraud, treacherous
+identify: distinguish
+ideology: abide, conventional, devise, enforcement, irregular, obsolete, peculiar, procedure, regulate, trend, violate
+idol: perfection
+illuminate: enlighten
+illusion: deception
+immature: junior, tender, youthful
+immerse: enclose, penetrate
+immunity: assert, comprehension, diagnose, emphasize, empower, endurance, infectious, mighty, nutritious, recollect, recovery, reinforce, resilience, resistance, robust, strengthen, tumour, urge, vigorous
+impatient: eagerness, harass, restless
+implement: compel, enforce, execute, oblige
+implore: plead
+imply: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, involve, possibility, privacy, quote, relevant, represent, summarize, trivial, urge
+import: merchandise
+impress: abduct, discard, incite, surpass, upset
+impressive: astonishing, brilliant, effective, glorious, majestic, stunning
+impulse: abrupt, accelerate, agile, efficient, intense, intensify, perishable, precise, sensitive, swift, urge, urgency, vitality
+inactive: accumulate, evolve, passive, static
+incite: impress
+incredible: anticipation, fabulous, optimistic, reliable
+indicate: reflect, represent
+indifferent: moderate, neutral
+industrious: diligent
+inevitable: fatal
+infectious: contagious, diagnose, immunity, recovery, tumour
+inferiority: shortcut
+inflict: distress, intrude, lament, melancholy, suffering, tragedy, tragic, upset
+inhabit: dwell
+initial: commence, initiate, initiative, trigger
+initiate: commence, devise, initial, initiative, innovate, trigger
+initiative: commence, enterprise, initial, initiate, trigger
+innovate: initiate
+insecure: vulnerable
+insert: enclose, penetrate
+insight: aptitude, brilliant, comprehend, cunning, enlighten, logical, morality, prudence, sophisticated
+insignificant: crucial, equip, exclusive, major, minor, occasion, prominent, significant, superficial, trivial, urgent, vital
+inspector: tyrant
+inspiration: aspiration
+integrity: allegiance, authentic, essence, frank, sincerity
+intense: abrupt, abundant, accelerate, adorable, adore, agile, ample, arid, bliss, brilliant, brutal, catastrophe, considerable, delicate, delighted, efficient, epic, excessive, feeble, filthy, impulse, intensify, keen, massive, maximum, moderate, outnumber, overweight, perishable, precise, revere, sensitive, sufficient, swift, terrific, tragic, urgency, urgent, violent, vitality, vivid
+intensify: abrupt, accelerate, agile, amplify, condense, efficient, enhance, erupt, impulse, intense, modify, perishable, precise, sensitive, swift, urgency, vitality
+intercept: prohibit, prohibition, refusal, restricted
+interpret: depict, execute, portray, represent
+interrupt: disrupt, terminate
+intervene: occur
+intimidate: bully, discourage, restrain
+intrude: inflict, trespass, violate
+intuition: amplify
+invaluable: charge, discount
+invasion: controversial, dispute, resolve
+involve: compel, elaborate, exact, imply, refine
+irregular: abide, abnormal, casual, conventional, devise, enforcement, ideology, obsolete, occasional, peculiar, procedure, regulate, trend, violate
+irritated: frustration, fury, upset
+junior: immature, minor
+justify: confirm, plead, relieve
+keen: bully, intense, lament
+lament: distress, inflict, keen, melancholy, suffering, tragedy, tragic, upset, wail
+liberate: generate
+literate: educated
+logical: aptitude, brilliant, comprehend, cunning, enlighten, insight, morality, prudence, rational, sophisticated, valid
+longing: aspiration, aspire, voluntary, yearning
+majestic: impressive
+major: chamber, considerable, crucial, enterprise, equip, exclusive, feat, gigantic, insignificant, massive, menace, occasion, prolong, prominent, reservoir, senior, significant, supreme, tremendous, urgent, vital
+malnutrition: bully, critical, delicate, feeble
+massive: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, chamber, considerable, delicate, delighted, enterprise, epic, excessive, feat, feeble, filthy, gigantic, intense, major, maximum, menace, moderate, outnumber, overweight, prolong, reservoir, revere, sufficient, supreme, tragic, tremendous, urgent
+maximum: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, moderate, outnumber, overweight, revere, sufficient, supreme, tragic, urgent
+meaningful: significant
+meditate: contemplate, ponder, reflect, speculate
+melancholy: distress, inflict, lament, suffering, tragedy, tragic, upset
+menace: chamber, considerable, endanger, enterprise, feat, gigantic, hazardous, major, massive, peril, prolong, reservoir, risky, supreme, threat, tremendous
+merchandise: import
+mercy: compassion, gracious, pathetic, pity
+merit: virtue
+mighty: assert, comprehension, emphasize, empower, endurance, immunity, nutritious, recollect, reinforce, resilience, robust, strengthen, urge, vigorous
+mingle: modify
+minor: insignificant, junior, modest
+mobilize: circulate, displace, summon
+mock: disgrace, mockery, ridicule, sarcasm, scandal
+mockery: disgrace, mock, ridicule, sarcasm, scandal
+moderate: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, indifferent, intense, massive, maximum, modest, modify, outnumber, overweight, restrain, revere, subdue, sufficient, tragic, urgent
+modest: arrogant, minor, moderate, vanity
+modify: accelerate, aggravate, charge, compensate, condense, contaminate, contract, contribute, corrupt, develop, elaborate, elevate, extend, glorify, intensify, mingle, moderate, obscure, perplex, proof, refine, restore, simplify, sober, strengthen, subdue, tender, terminate, unfit
+morale: courageous, discourage, encouragement, heroism, valour
+morality: aptitude, brilliant, comprehend, cunning, enlighten, insight, logical, prudence, sophisticated
+mortal: execute, fatal
+mould: sculpture, upset
+movement: trend
+nasty: abuse, adversity, contaminate, disgusting, filthy, offensive, resent
+navigate: obstruct, shortcut
+needy: anaemia, deficiency, perfection, scarcity
+negotiation: discussion
+neutral: indifferent
+notable: worthy
+nurture: foster, sustain, upbringing
+nutritious: assert, comprehension, emphasize, empower, endurance, immunity, mighty, recollect, reinforce, resilience, robust, strengthen, urge, vigorous
+oblige: accommodate, compel, comply, enforce, implement
+obscure: humid, modify, overcast, vague
+obsolete: abide, conventional, devise, enforcement, ideology, irregular, peculiar, procedure, regulate, trend, violate
+obstruct: hinder, navigate, shortcut
+occasion: crucial, equip, exclusive, insignificant, major, prominent, significant, urgent, vital
+occasional: casual, irregular
+occur: anticipate, coincide, develop, intervene, proceed
+odd: peculiar, unusual
+offence: blunder, exploitation, offensive, refute
+offensive: abuse, adversity, contaminate, disgusting, filthy, nasty, offence, resent
+opposition: resistance
+oppress: atrocity, brutal, evil, persecute, ruthless, savage, scoundrel, subdue, tyranny, tyrant
+optimistic: anticipation, incredible, positive, reliable
+ordeal: cope
+orient: accommodate, adapt
+outnumber: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, overweight, revere, sufficient, tragic, urgent
+outstanding: prominent
+overcast: humid, obscure
+overjoyed: bliss, delight, delighted, exclaim, prosperity, prosperous, rejoice
+overthrow: upset
+overweight: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, revere, sufficient, tragic, urgent
+overwhelm: charge, devastate, seize, stagger
+partial: biased
+partition: zone
+passive: inactive
+pathetic: compassion, gracious, mercy, pity, ridiculous
+peculiar: abide, awkward, conventional, devise, enforcement, exotic, extraordinary, ideology, irregular, obsolete, odd, procedure, regulate, trend, unusual, violate
+penetrate: immerse, insert
+perfection: anaemia, deficiency, idol, needy, scarcity
+peril: compromise, endanger, hazardous, menace, risky
+perish: famish, yield
+perishable: abrupt, accelerate, agile, efficient, impulse, intense, intensify, precise, sensitive, swift, urgency, vitality
+perpetual: constant, eternal
+perplex: amaze, bewilder, modify
+persecute: oppress
+pity: compassion, gracious, mercy, pathetic
+plead: allege, appeal, implore, justify
+plight: vow
+ponder: contemplate, meditate, reflect, speculate
+portray: depict, interpret, represent
+positive: optimistic
+possess: dominate, exhibit
+possibility: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, privacy, quote, relevant, represent, summarize, trivial, urge
+precaution: caution
+precise: abrupt, accelerate, agile, efficient, exact, impulse, intense, intensify, perishable, sensitive, swift, urgency, vitality
+prejudice: bias
+prestige: appreciate, dignity, glorious, glory, revere, tribute
+presume: anticipate, approval, assume, assumption, concede, consent
+prevail: accomplishment, breakthrough, captivate, champion, dominate, successful
+primitive: crude
+privacy: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, quote, relevant, represent, summarize, trivial, urge
+procedure: abide, conventional, devise, enforcement, ideology, irregular, obsolete, peculiar, regulate, trend, violate
+proceed: embark, fare, occur
+procure: secure
+prohibit: intercept, prohibition, refusal, restricted
+prohibition: intercept, prohibit, refusal, restricted
+prolong: chamber, considerable, enterprise, extend, feat, gigantic, major, massive, menace, reservoir, retain, supreme, sustain, tremendous
+prominent: crucial, equip, exclusive, insignificant, major, occasion, outstanding, significant, urgent, vital
+proof: modify, strengthen
+propose: advocate, submit, urge
+prosecute: pursue
+prosper: thrive
+prosperity: bliss, delight, delighted, exclaim, overjoyed, prosperous, rejoice
+prosperous: bliss, delight, delighted, exclaim, overjoyed, prosperity, rejoice, successful
+prudence: aptitude, brilliant, comprehend, cunning, enlighten, insight, logical, morality, sophisticated
+pursue: haunt, prosecute
+pursuit: quest
+quest: appeal, breakthrough, detect, expedition, pursuit
+quote: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, relevant, represent, summarize, trivial, urge
+radiant: adorable, fabulous, superb
+ransack: burglar
+ration: allocate
+rational: logical
+realization: recognition
+realize: appreciate, yield
+rebellious: discontent
+recede: retire
+recognition: realization
+recollect: assert, comprehension, emphasize, empower, endurance, immunity, mighty, nutritious, reinforce, resilience, retrieve, robust, strengthen, urge, vigorous
+reconcile: accommodate, resign, submit
+recovery: diagnose, immunity, infectious, tumour
+refine: crude, develop, distinct, elaborate, evident, involve, modify, sacred, vague, vivid
+reflect: contemplate, indicate, meditate, ponder, speculate
+refusal: intercept, prohibit, prohibition, restricted
+refute: blunder, exploitation, offence, renounce
+regulate: abide, conventional, devise, enforcement, ideology, irregular, obsolete, peculiar, procedure, restrain, trend, violate, zone
+reinforce: assert, comprehension, emphasize, empower, endurance, immunity, mighty, nutritious, recollect, resilience, robust, strengthen, urge, vigorous
+rejoice: bliss, delight, delighted, exclaim, glory, overjoyed, prosperity, prosperous
+relevant: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, quote, represent, summarize, trivial, urge
+reliable: anticipation, authentic, incredible, optimistic
+relieve: frank, justify, soothe
+remarkable: amaze, amazement, astonish, astonishing, exclaim, extraordinary, significant, tremendous
+remote: distant
+renounce: refute, resign
+repel: revolt
+represent: advocate, assert, assumption, comply, comprehend, contradiction, convey, depict, elaborate, emphasize, encouragement, endorse, exaggeration, imply, indicate, interpret, portray, possibility, privacy, quote, relevant, summarize, trivial, urge
+resent: abuse, adversity, contaminate, disgusting, filthy, nasty, offensive
+reservoir: chamber, considerable, enterprise, feat, gigantic, major, massive, menace, prolong, supreme, tremendous
+resign: reconcile, renounce, retire, submit
+resilience: assert, comprehension, emphasize, empower, endurance, immunity, mighty, nutritious, recollect, reinforce, robust, strengthen, urge, vigorous
+resistance: immunity, opposition
+resolve: controversial, dispute, distinguish, invasion, terminate
+restless: discontent, eagerness, harass, impatient
+restore: modify, revive
+restrain: discourage, intimidate, moderate, regulate
+restraint: simplicity
+restricted: intercept, prohibit, prohibition, refusal
+retain: prolong, sustain
+retire: discard, displace, fatigue, recede, resign, terminate
+retrieve: convey, recollect
+revere: abundant, adorable, adore, ample, appreciate, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, dignity, epic, excessive, feeble, filthy, glorious, glory, intense, massive, maximum, moderate, outnumber, overweight, prestige, sufficient, tragic, tribute, urgent
+revive: restore, thrive
+revolt: repel, uprising
+revolve: circulate, displace
+ridicule: disgrace, mock, mockery, sarcasm, scandal
+ridiculous: pathetic
+risky: endanger, hazardous, menace, peril
+robust: assert, comprehension, emphasize, empower, endurance, immunity, mighty, nutritious, recollect, reinforce, resilience, stout, strengthen, urge, vigorous
+ruthless: atrocity, brutal, evil, oppress, savage, scoundrel, tyranny, tyrant
+sacred: crude, distinct, divine, evident, refine, vague, vivid, worthy
+sarcasm: disgrace, mock, mockery, ridicule, scandal
+savage: atrocity, brutal, evil, oppress, ruthless, scoundrel, tyranny, tyrant, vicious, violent
+scandal: disgrace, mock, mockery, ridicule, sarcasm
+scarcity: anaemia, deficiency, needy, perfection
+scoundrel: atrocity, brutal, evil, oppress, ruthless, savage, tyranny, tyrant
+sculpture: mould
+secure: procure, strengthen
+seize: abduct, appropriate, assume, confiscate, fascinate, grapple, overwhelm
+selfishness: temptation
+senior: major
+sensitive: abrupt, accelerate, agile, delicate, efficient, impulse, intense, intensify, perishable, precise, swift, tender, urgency, vitality
+serenity: calmness, soothe, tranquil, tranquillity
+shortcut: inferiority, navigate, obstruct
+significant: considerable, crucial, equip, exclusive, fundamental, insignificant, major, meaningful, occasion, prominent, remarkable, urgent, vital
+simplicity: restraint
+simplify: facilitate, horizontal, modify, vertical
+sincerity: allegiance, authentic, essence, frank, integrity
+sober: modify
+soothe: calmness, relieve, serenity, tranquil, tranquillity
+sophisticated: aptitude, brilliant, comprehend, cunning, enlighten, insight, logical, morality, prudence
+spacious: convenient
+speculate: anticipate, contemplate, develop, meditate, ponder, reflect
+stagger: overwhelm
+static: inactive
+stout: robust
+strengthen: assert, comprehension, confirm, emphasize, empower, endurance, immunity, mighty, modify, nutritious, proof, recollect, reinforce, resilience, robust, secure, urge, vigorous
+strive: endeavour
+stunning: impressive
+subdue: moderate, modify, oppress
+submit: propose, reconcile, resign, undergo, yield
+successful: accomplishment, breakthrough, captivate, champion, prevail, prosperous, victorious
+suffering: distress, inflict, lament, melancholy, tragedy, tragic, upset
+sufficient: abundant, adequate, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, epic, excessive, feeble, filthy, intense, massive, maximum, moderate, outnumber, overweight, revere, tragic, urgent
+summarize: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, possibility, privacy, quote, relevant, represent, trivial, urge
+summit: attain, elevation
+summon: defy, mobilize
+superb: adorable, brilliant, fabulous, radiant
+superficial: apparent, insignificant, trivial
+supreme: chamber, considerable, dominant, enterprise, feat, gigantic, major, massive, maximum, menace, prolong, reservoir, tremendous
+surpass: discard, exceed, impress
+suspicious: doubtful
+sustain: acknowledge, confirm, nurture, prolong, retain, verify
+swift: abrupt, accelerate, agile, efficient, impulse, intense, intensify, perishable, precise, sensitive, urgency, vitality
+temptation: selfishness
+tender: affectionate, delicate, immature, modify, sensitive
+terminate: consume, deadline, displace, endless, eternity, interrupt, modify, resolve, retire
+terrific: extraordinary, intense, tremendous
+threat: menace
+thrive: prosper, revive
+tough: bully, violent
+tragedy: catastrophe, distress, inflict, lament, melancholy, suffering, tragic, upset
+tragic: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, delicate, delighted, distress, epic, excessive, feeble, filthy, inflict, intense, lament, massive, maximum, melancholy, moderate, outnumber, overweight, revere, suffering, sufficient, tragedy, upset, urgent
+tranquil: calmness, serenity, soothe, tranquillity
+tranquillity: calmness, serenity, soothe, tranquil
+transmit: conduct, convey, displace
+treacherous: betrayal, deceive, deception, fraud, hypocrisy
+treason: betrayal
+tremendous: amaze, amazement, astonish, astonishing, chamber, considerable, enterprise, exclaim, extraordinary, feat, gigantic, major, massive, menace, prolong, remarkable, reservoir, supreme, terrific
+tremor: vibration
+trench: trespass
+trend: abide, conventional, devise, enforcement, ideology, irregular, movement, obsolete, peculiar, procedure, regulate, violate
+trespass: intrude, trench, violate
+tribute: appreciate, dignity, glorious, glory, prestige, revere
+trigger: commence, initial, initiate, initiative
+trivial: advocate, assert, assumption, comply, comprehend, contradiction, convey, elaborate, emphasize, encouragement, endorse, exaggeration, imply, insignificant, possibility, privacy, quote, relevant, represent, summarize, superficial, urge
+tumour: diagnose, immunity, infectious, recovery
+tyranny: atrocity, brutal, evil, oppress, ruthless, savage, scoundrel, tyrant
+tyrant: atrocity, brutal, evil, inspector, oppress, ruthless, savage, scoundrel, tyranny
+uncertain: doubtful
+undergo: submit
+unfit: modify
+unusual: exotic, extraordinary, odd, peculiar
+upbringing: nurture
+uprising: revolt
+upset: bewilder, charge, displace, distract, distress, frustration, fury, impress, inflict, irritated, lament, melancholy, mould, overthrow, suffering, tragedy, tragic
+urge: advocate, assert, assumption, comply, comprehend, comprehension, contradiction, convey, elaborate, emphasize, empower, encouragement, endorse, endurance, exaggeration, immunity, imply, impulse, mighty, nutritious, possibility, privacy, propose, quote, recollect, reinforce, relevant, represent, resilience, robust, strengthen, summarize, trivial, vigorous
+urgency: abrupt, accelerate, agile, efficient, impulse, intense, intensify, perishable, precise, sensitive, swift, vitality
+urgent: abundant, adorable, adore, ample, arid, bliss, brilliant, catastrophe, considerable, crucial, delicate, delighted, epic, equip, excessive, exclusive, feeble, filthy, insignificant, intense, major, massive, maximum, moderate, occasion, outnumber, overweight, prominent, revere, significant, sufficient, tragic, vital
+vacancy: vacuum
+vacuum: vacancy
+vague: crude, distinct, evident, obscure, refine, sacred, vivid
+valid: logical
+valour: courageous, discourage, encouragement, heroism, morale
+vanity: arrogant, modest
+verify: assert, confirm, sustain
+vertical: facilitate, horizontal, simplify
+vibration: tremor
+vicious: brutal, dreadful, evil, horror, savage
+victorious: successful
+vigilant: watchful
+vigorous: assert, comprehension, emphasize, empower, endurance, immunity, mighty, nutritious, recollect, reinforce, resilience, robust, strengthen, urge
+violate: abide, blunder, conventional, devise, enforcement, ideology, intrude, irregular, obsolete, peculiar, procedure, regulate, trend, trespass
+violent: intense, savage, tough
+virtue: merit
+vital: critical, crucial, equip, exclusive, insignificant, major, occasion, prominent, significant, urgent
+vitality: abrupt, accelerate, agile, efficient, impulse, intense, intensify, perishable, precise, sensitive, swift, urgency
+vivid: brilliant, crude, distinct, evident, intense, refine, sacred, vague
+voluntary: aspiration, aspire, longing, yearning
+vow: plight
+vulnerable: insecure
+wail: lament
+watchful: contempt, vigilant
+wither: diminish
+worthy: eligible, notable, sacred
+yearning: aspiration, aspire, longing, voluntary
+yield: concede, consent, generate, perish, realize, submit
+youthful: immature
+zeal: eagerness
+zone: partition, regulate

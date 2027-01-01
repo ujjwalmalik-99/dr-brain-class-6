@@ -1,0 +1,946 @@
+# word | meaning | kind
+# kind: thing, idea, doing, how, small, number, time, colour. Wrong answers come from words of the same kind.
+# The child learns from the top to the bottom. Write new words at the end, then nobody loses his place.
+abnormal | जो आम जैसा न हो | how
+accountability | जवाबदेही | idea
+accompany | साथ जाना | doing
+abuse | बुरा बर्ताव | idea
+abduct | ज़बरदस्ती उठा ले जाना | doing
+abrupt | एकदम से होने वाला | how
+acquisition | पाने का काम | idea
+abundant | बहुत अधिक मात्रा में | how
+anaemia | खून की कमी | thing
+abide | नियम पर चलना | doing
+administrator | काम-काज चलाने वाला | thing
+accidental | अनजाने में हुआ | how
+agenda | बैठक के विषयों की सूची | thing
+adversity | बुरा वक्त | idea
+accomplishment | पूरी की हुई कामयाबी | idea
+accumulate | धीरे-धीरे जमा होना | doing
+addicted | लत लगा हुआ | how
+accelerate | रफ़्तार बढ़ाना | doing
+adequate | जितना चाहिए उतना | how
+aftermath | बाद का असर | idea
+adulthood | जवान होने की उम्र | idea
+acknowledge | स्वीकार करना | doing
+adjacent | सटा हुआ | how
+accommodate | ठहरने की जगह देना | doing
+allegiance | वफ़ादार रहना | idea
+adorable | बहुत प्यारा | how
+ammunition | गोला-बारूद | thing
+affectionate | प्यार करने वाला | how
+adapt | माहौल में ढलना | doing
+advocate | किसी बात की तरफ़दारी करना | doing
+amusement | मनबहलाव | idea
+aggressive | हमलावर स्वभाव का | how
+aggression | हमलावर मिज़ाज | idea
+aggravate | हालत और बिगाड़ना | doing
+agile | चुस्त | how
+adore | बहुत ज़्यादा प्यार करना | doing
+anticipation | पहले से लगी आस | idea
+vein | नस | thing
+ambitious | ऊँचे सपने वाला | how
+alliance | गठबंधन | idea
+ample | भरपूर मात्रा में | how
+aptitude | किसी काम की कुदरती समझ | idea
+allege | बिना सबूत इल्ज़ाम लगाना | doing
+apprentice | काम सीखने वाला | thing
+anonymous | गुमनाम | how
+aspiration | आगे बढ़ने की चाह | idea
+aid | मदद पहुँचाना | doing
+allocate | हिस्सा तय करना | doing
+apparent | ज़ाहिर | how
+amazement | अचंभा | idea
+appliance | घर में काम आने वाली मशीन | thing
+atrocity | अत्याचार | idea
+appropriate | मुनासिब | how
+amplify | आवाज़ बढ़ाना | doing
+arid | बहुत सूखा इलाका | how
+allot | बाँटकर देना | doing
+audacity | दुस्साहस | idea
+anniversary | सालगिरह | idea
+arrogant | अहंकारी | how
+anticipate | पहले से भाँप लेना | doing
+astonishing | चौंकाने वाला | how
+backwardness | पीछे रह जाना | idea
+carnivore | मांस खाने वाला जानवर | thing
+amaze | हैरान कर देना | doing
+authentic | बिल्कुल असली | how
+aspire | ऊँची चाह रखना | doing
+approval | सहमति | idea
+artefact | पुराने ज़माने की चीज़ | thing
+automatic | अपने आप चलने वाला | how
+bias | पक्षपात | idea
+awkward | अटपटा | how
+appeal | अपील करना | doing
+assert | ज़ोर देकर अपनी बात रखना | doing
+bliss | बहुत गहरी खुशी | idea
+baffled | चकराया हुआ | how
+assembly | सभा | idea
+burglar | घर में सेंध लगाने वाला | thing
+beneficial | फ़ायदेमंद | how
+attain | मंज़िल पा लेना | doing
+blunder | भारी भूल | idea
+biased | एक का पक्ष लेने वाला | how
+appreciate | कद्र करना | doing
+blank | कोरा | how
+assumption | मान ली गई बात | idea
+boundary | सीमा रेखा | idea
+authorize | अधिकार देना | doing
+autobiography | आत्मकथा | thing
+bleak | वीरान | how
+assemble | एक जगह इकट्ठा होना | doing
+brief | थोड़े शब्दों का | how
+breakthrough | बड़ी सफलता की खोज | idea
+banish | देश से निकालना | doing
+authority | अधिकार | idea
+brilliant | बहुत होशियार | how
+brutality | वहशीपन | idea
+assume | मान बैठना | doing
+brittle | झट से टूटने वाला | how
+omnivore | सब कुछ खाने वाला | thing
+bewilder | चकरा देना | doing
+brutal | वहशी | how
+catastrophe | बहुत बड़ी तबाही | idea
+bankruptcy | दिवाला | idea
+casual | बेतकल्लुफ़ | how
+bombard | गोले बरसाना | doing
+budget | आय-व्यय का हिसाब | thing
+astonish | अचंभे में डालना | doing
+chaos | अफ़रा-तफ़री | idea
+chaotic | अफ़रा-तफ़री वाला | how
+champion | विजेता | thing
+chronic | लंबे समय से चला आ रहा | how
+captivate | दिल जीत लेना | doing
+betrayal | गद्दारी | idea
+citizenship | नागरिकता | idea
+civilized | सभ्य | how
+boycott | मिलकर नाता तोड़ना | doing
+collaboration | साथ मिलकर काम | idea
+coincide | एक ही समय पर होना | doing
+classical | पुराने उस्तादों वाला | how
+coarse | मोटा और खुरदुरा | how
+breakdown | गाड़ी का खराब होना | idea
+commemorate | याद में मनाना | doing
+chlorophyll | पत्तों का हरा रंग | thing
+bully | कमज़ोर को सताना | doing
+comprehension | समझने की ताकत | idea
+compact | कम जगह घेरने वाला | how
+chamber | बड़ा कक्ष | thing
+competent | काबिल | how
+conscience | ज़मीर | idea
+charge | दाम वसूलना | doing
+commence | आगाज़ करना | doing
+calmness | चैन | idea
+civilian | आम नागरिक | thing
+compulsory | जो करना ही पड़े | how
+conscious | होश में | how
+consensus | आम राय | idea
+compel | मजबूर करना | doing
+circulate | घूमते रहना | doing
+unconscious | बेहोश | how
+capacity | कितना समा सकता है | idea
+consolation | दिलासा | idea
+considerable | काफ़ी बड़ा | how
+compensate | नुकसान भरना | doing
+considerate | दूसरों का ख्याल रखने वाला | how
+contempt | नीची नज़र से देखना | idea
+caution | एहतियात | idea
+constant | लगातार एक जैसा | how
+cling | चिपके रहना | doing
+compile | जानकारी जुटाकर लिखना | doing
+continuity | सिलसिला | idea
+condensation | भाप का पानी बनना | thing
+contagious | छूने से फैलने वाला | how
+commodity | बिकने वाली चीज़ | thing
+controversial | जिस पर झगड़ा हो | how
+circumstance | हालात | idea
+contradiction | आपस में उलटी बात | idea
+comply | बात मानकर चलना | doing
+convenient | सहूलियत वाला | how
+comprehend | बात समझ लेना | doing
+conventional | पुराने चलन वाला | how
+concede | हारकर मान लेना | doing
+courtesy | तमीज़ वाला बर्ताव | idea
+corrupt | भ्रष्ट | how
+clue | सुराग | idea
+component | पुर्ज़ा | thing
+conduct | काम चलाना | doing
+courageous | साहसी | how
+credibility | भरोसे के लायक होना | idea
+condense | गाढ़ा करना | doing
+consumer | इस्तेमाल करने वाला | thing
+insulator | जिससे बिजली न गुज़रे | thing
+creative | नया रचने वाला | how
+confiscate | छीनकर ज़ब्त कर लेना | doing
+deception | छल | idea
+critical | नाज़ुक हालत वाला | how
+confirm | पक्का करना | doing
+combination | मेल | idea
+crucial | बेहद अहम | how
+dedication | पूरी लगन | idea
+confront | आमने-सामने होना | doing
+crude | कच्चा और बिना साफ़ किया | how
+consist | से मिलकर बना होना | doing
+compassion | करुणा | idea
+defiance | खुली नाफ़रमानी | idea
+cunning | मक्कार | how
+conspire | साज़िश रचना | doing
+critic | कमियाँ बताने वाला | thing
+deliberation | गहरा सोच-विचार | idea
+current | इस समय का | how
+contract | ठेका | thing
+consume | खाकर या जलाकर खत्म करना | doing
+defective | खराबी वाला | how
+complexity | पेचीदगी | idea
+definite | निश्चित | how
+contemplate | गहराई से सोचना | doing
+descent | उतार | idea
+delicate | बहुत नाज़ुक | how
+contaminate | गंदा और खराब करना | doing
+contraction | सिकुड़न | thing
+delighted | बहुत खुश | how
+contrive | तरकीब निकालना | doing
+deterioration | बिगड़ती हालत | idea
+compromise | बीच का समझौता | idea
+desperate | मजबूर और बेताब | how
+cope | मुश्किल से निपटना | doing
+diligence | मन लगाकर मेहनत | idea
+determined | पक्के इरादे वाला | how
+consent | रज़ामंदी | idea
+contribute | योगदान देना | doing
+devoted | पूरे दिल से लगा हुआ | how
+decipher | गुप्त लिखावट पढ़ना | doing
+currency | देश का पैसा | thing
+discomfort | बेआरामी | idea
+diligent | मेहनती | how
+disastrous | तबाही लाने वाला | how
+discontent | मन न भरना | idea
+convey | बात पहुँचाना | doing
+defy | खुलकर हुक्म न मानना | doing
+conspiracy | साज़िश | idea
+disciplined | कायदे में रहने वाला | how
+devotee | भक्त | thing
+disgrace | बदनामी | idea
+degrade | दर्जा गिराना | doing
+crust | ऊपरी कड़ी परत | thing
+disgusting | घिनौना | how
+cripple | अपंग बनाना | doing
+distant | दूर का | how
+construction | निर्माण | idea
+displacement | घर-बार छूटना | idea
+distinct | साफ़ अलग दिखने वाला | how
+depict | चित्र या शब्दों में दिखाना | doing
+deceive | झाँसा देना | doing
+detergent | कपड़े धोने का पाउडर | thing
+diverse | अलग-अलग तरह का | how
+disposal | निपटारा | idea
+contest | प्रतियोगिता | idea
+deport | वापस अपने देश भेजना | doing
+disruption | काम में रुकावट | idea
+divine | भगवान का | how
+dominant | सबसे हावी | how
+demolish | इमारत गिराना | doing
+distinction | सबसे अलग पहचान | idea
+detain | रोककर रखना | doing
+doubtful | जिस पर शक हो | how
+dreadful | डरावना | how
+director | फ़िल्म बनवाने वाला | thing
+contrast | आपस का उलटापन | idea
+distress | मुसीबत | idea
+deteriorate | हालत बिगड़ना | doing
+deprive | हक छीन लेना | doing
+durable | बरसों चलने वाला | how
+episode | कड़ी | thing
+decomposition | सड़कर टूटना | thing
+convenience | सहूलियत | idea
+dynamic | जोश और बदलाव से भरा | how
+devastate | तहस-नहस करना | doing
+diversity | तरह-तरह का होना | idea
+ascend | ऊपर चढ़ना | doing
+economical | किफ़ायती | how
+educated | पढ़ा-लिखा | how
+eagerness | उतावलापन | idea
+devise | तरीका सोच निकालना | doing
+effective | असरदार | how
+creativity | नया सोचने का गुण | idea
+efficient | काम में तेज़ और अच्छा | how
+elevation | समुद्र तल से ऊँचाई | idea
+detect | पता लगाना | doing
+devour | भूखे की तरह खा जाना | doing
+eloquence | बोलने की कला | idea
+elegant | सलीकेदार | how
+exhibit | नुमाइश की चीज़ | thing
+criticism | कमियाँ निकालना | idea
+diet | खानपान | thing
+eligible | जो लायक हो | how
+diagnose | बीमारी पहचानना | doing
+develop | आगे बढ़ाना | doing
+eminent | जाना-माना | how
+emancipation | गुलामी से आज़ादी | idea
+cultivation | खेती-बाड़ी | idea
+endless | जो कभी खत्म न हो | how
+embarrassment | झेंप | idea
+discard | बेकार समझकर फेंकना | doing
+editor | संपादक | thing
+enthusiastic | जोश वाला | how
+diminish | घटते चले जाना | doing
+envious | दूसरे से जलने वाला | how
+import | बाहर से मँगाया माल | thing
+dispatch | रवाना करना | doing
+deadline | आखिरी तारीख | idea
+empathy | दूसरे का दर्द महसूस करना | idea
+equivalent | बराबर मूल्य का | how
+discourage | हौसला तोड़ना | doing
+eternal | हमेशा रहने वाला | how
+endeavour | पूरी कोशिश | idea
+disperse | तितर-बितर होना | doing
+evident | साफ़ ज़ाहिर | how
+deficiency | कमी | idea
+displace | अपनी जगह से हटाना | doing
+endurance | सहने की ताकत | idea
+evil | शैतानी | how
+disguise | भेस बदलना | doing
+fare | यात्रा का किराया | thing
+enforcement | कानून लागू करना | idea
+exact | ठीक-ठीक | how
+electricity | बिजली का करंट | thing
+disregard | ध्यान ही न देना | doing
+excessive | ज़रूरत से ज़्यादा | how
+display | दिखाने के लिए रखना | doing
+exclusive | सिर्फ़ खास लोगों का | how
+delight | बड़ी खुशी | idea
+enterprise | बड़ा कारोबार | idea
+hermit | अकेला रहने वाला साधु | thing
+disrupt | चलते काम को रोकना | doing
+exhausted | थककर चूर | how
+epic | बहुत लंबी वीर गाथा | idea
+exotic | दूर देश का अनोखा | how
+distort | तोड़-मरोड़कर पेश करना | doing
+destiny | तकदीर | idea
+distinguish | फ़र्क पहचानना | doing
+extinct | दुनिया से मिट चुका | how
+essence | असली निचोड़ | idea
+extraordinary | असाधारण | how
+determination | दृढ़ निश्चय | idea
+distract | ध्यान भटकाना | doing
+fountain | फव्वारा | thing
+fabulous | लाजवाब | how
+dominate | हावी होना | doing
+eternity | जिस समय का अंत न हो | idea
+fatal | मौत लाने वाला | how
+exhaust | गाड़ी का धुआँ | thing
+etiquette | तौर-तरीके | idea
+feeble | बहुत कमज़ोर | how
+dwell | बसेरा करना | doing
+dignity | मान-मर्यादा | idea
+eliminate | जड़ से हटाना | doing
+filthy | बहुत गंदा | how
+exile | देश निकाला | idea
+flexible | लचीला | how
+elaborate | खोलकर बताना | doing
+emphasize | किसी बात पर ज़ोर देना | doing
+exploitation | किसी का गलत फ़ायदा उठाना | idea
+frank | मुँह पर सच कहने वाला | how
+disagreement | असहमति | idea
+gallery | चित्रों का हॉल | thing
+elevate | ऊपर उठाना | doing
+host | मेज़बान | thing
+frosty | पाले वाला | how
+expertise | महारत | idea
+fundamental | बुनियादी | how
+fossil | पत्थर बने पुराने जीव | thing
+embark | सफ़र पर निकलना | doing
+enclose | चारों ओर से घेरना | doing
+gigantic | दैत्य जैसा बड़ा | how
+extravagance | फ़िज़ूलखर्ची | idea
+discount | छूट का दाम | idea
+gifted | जन्म से हुनरमंद | how
+empower | ताकत और हक देना | doing
+feat | बड़ा कारनामा | idea
+glorious | शान वाला | how
+endanger | खतरे में डालना | doing
+goods | बिक्री का माल | thing
+discussion | चर्चा | idea
+enchant | जादू कर देना | doing
+graceful | अदा वाला | how
+folklore | लोक कथाएँ | idea
+gracious | मेहरबान | how
+inspector | जाँच करने वाला अफ़सर | thing
+enforce | सख़्ती से लागू करना | doing
+endorse | किसी की बात का साथ देना | doing
+foresight | दूर की सोच | idea
+hasty | जल्दबाज़ | how
+hazardous | जोखिम भरा | how
+dispute | झगड़ा | idea
+hereditary | खानदानी | how
+fraud | धोखाधड़ी | idea
+habitat | जानवर का रहने का इलाका | thing
+enrich | और बेहतर बनाना | doing
+enhance | और निखारना | doing
+fury | प्रचंड गुस्सा | idea
+hesitant | झिझकने वाला | how
+duration | कितनी देर का समय | idea
+hilarious | हँसा-हँसाकर लोटपोट करने वाला | how
+enlighten | ज्ञान देना | doing
+handicraft | हाथ की कारीगरी | thing
+equip | ज़रूरी सामान देना | doing
+grievance | शिकवा | idea
+horizontal | लेटा हुआ सीधा | how
+enrol | नाम लिखवाना | doing
+vertical | खड़ा सीधा | how
+efficiency | अच्छे से काम करने की खूबी | idea
+heroism | वीरता | idea
+hostile | दुश्मन जैसा | how
+evacuate | जगह खाली कराना | doing
+humid | उमस भरा | how
+eradicate | जड़ से मिटाना | doing
+hindrance | अड़चन | idea
+investor | पैसा लगाने वाला | thing
+encouragement | हौसला बढ़ाने की बात | idea
+identical | हूबहू एक जैसा | how
+evolve | धीरे-धीरे बदलते जाना | doing
+erupt | ज्वालामुखी फूटना | doing
+hibernation | सर्दी भर की नींद | thing
+illiterate | अनपढ़ | how
+idol | पूजा की मूर्ति | thing
+hoax | झूठी खबर | idea
+literate | पढ़ना-लिखना जानने वाला | how
+evade | बचकर निकल जाना | doing
+era | युग | idea
+horror | दहशत | idea
+imaginary | सोच में बनाया हुआ | how
+exceed | हद से आगे निकलना | doing
+immature | बचकाना | how
+hypocrisy | ढोंग | idea
+exclaim | खुशी या हैरानी से चिल्लाना | doing
+immortal | जो कभी न मरे | how
+estimate | अनुमान | idea
+ideology | सोचने का ढंग | idea
+execute | मौत की सज़ा देना | doing
+impatient | बेसब्र | how
+facilitate | काम आसान बनाना | doing
+impolite | बेअदब | how
+nomad | खानाबदोश | thing
+exaggeration | बढ़ा-चढ़ाकर कही बात | idea
+impulse | मन की अचानक लहर | idea
+impressive | मन पर छाप छोड़ने वाला | how
+insurance | बीमा | thing
+inhale | साँस खींचना | doing
+famish | भूख से तड़पना | doing
+incentive | बढ़ावा | idea
+impure | अशुद्ध | how
+expedition | खोज की यात्रा | idea
+inaccurate | जो ठीक न हो | how
+foster | पाल-पोसकर बढ़ाना | doing
+inequality | बराबरी न होना | idea
+immunity | रोग से लड़ने की ताकत | thing
+exploit | फ़ायदा उठाना | doing
+inactive | सुस्त पड़ा हुआ | how
+glorify | गुणगान करना | doing
+inadequate | नाकाफ़ी | how
+landmark | जगह की पहचान | thing
+incredible | यकीन न होने लायक | how
+inferiority | छोटा होने का एहसास | idea
+extend | आगे तक बढ़ाना | doing
+extent | कहाँ तक की हद | idea
+indifferent | बेपरवाह | how
+grapple | गुत्थमगुत्था होना | doing
+ingenuity | जुगाड़ लगाने का हुनर | idea
+industrious | खूब मेहनत करने वाला | how
+inheritance | विरासत में मिली चीज़ | idea
+fascinate | मोह लेना | doing
+fatigue | थकान | idea
+inevitable | जो टल न सके | how
+harass | परेशान करते रहना | doing
+infectious | बीमारी फैलाने वाला | how
+hinder | अड़चन डालना | doing
+initiative | पहल | idea
+opposition | विपक्ष | thing
+inhuman | इंसानियत के खिलाफ़ | how
+generate | बिजली पैदा करना | doing
+lunar eclipse | चंद्र ग्रहण | thing
+initial | शुरुआती | how
+forgiveness | माफ़ी देना | idea
+innocence | मासूमियत | idea
+illuminate | रोशन करना | doing
+injured | ज़ख्मी | how
+luxury | ऐश-ओ-आराम | thing
+frustration | झुँझलाहट | idea
+insane | पागल | how
+innovation | नई सोच से बनी चीज़ | idea
+immerse | पूरा डुबो देना | doing
+grasp | कसकर पकड़ना | doing
+insecure | असुरक्षित | how
+insight | गहरी समझ | idea
+insignificant | जिसकी अहमियत न हो | how
+implement | योजना लागू करना | doing
+haunt | बार-बार याद आकर सताना | doing
+intense | बहुत गहरा और तेज़ | how
+integrity | सच्चाई और ईमान | idea
+glory | शान | idea
+medal | पदक | thing
+intentional | जानबूझकर किया | how
+imply | इशारों में कहना | doing
+malnutrition | सही खाना न मिलने की कमज़ोरी | thing
+interaction | आपसी मेलजोल | idea
+invaluable | अनमोल | how
+identify | पहचान करना | doing
+guidance | राह दिखाने का काम | idea
+irregular | जो नियम से न हो | how
+incite | दंगे के लिए उकसाना | doing
+interpretation | मतलब समझाना | idea
+irresponsible | गैर-ज़िम्मेदार | how
+patriot | देशभक्त | thing
+implore | गिड़गिड़ाना | doing
+harmony | मेल-मिलाप | idea
+irritated | चिढ़ा हुआ | how
+infer | पढ़कर मतलब निकालना | doing
+intolerance | बर्दाश्त न करना | idea
+keen | गहरी रुचि वाला | how
+intuition | मन की आवाज़ | idea
+inflict | चोट या दुख देना | doing
+impress | अच्छी छाप छोड़ना | doing
+merchandise | दुकान का माल | thing
+lifeless | बेजान | how
+logical | समझ में आने वाला | how
+hospitality | मेहमाननवाज़ी | idea
+invasion | बाहरी चढ़ाई | idea
+luxurious | ऐशो-आराम वाला | how
+initiate | पहल करना | doing
+indicate | इशारा करना | doing
+majestic | राजसी | how
+atom | परमाणु | thing
+isolation | सबसे अलगाव | idea
+humanity | इंसानियत | idea
+massive | बहुत भारी और बड़ा | how
+innovate | कुछ नया बनाना | doing
+inhabit | किसी जगह में रहना | doing
+meaningful | मतलब वाला | how
+malice | बदनीयती | idea
+preacher | उपदेश देने वाला | thing
+insert | बीच में डालना | doing
+mighty | बलवान | how
+mould | साँचा | thing
+melancholy | गहरी मायूसी | idea
+identity | पहचान | idea
+minimum | कम से कम | how
+intensify | और तेज़ होना | doing
+menace | बड़ा खतरा | idea
+maximum | ज़्यादा से ज़्यादा | how
+install | मशीन लगाना | doing
+illusion | भ्रम | idea
+minor | छोटा-मोटा | how
+intercept | रास्ते में ही रोक लेना | doing
+merit | गुण | idea
+major | बड़ा और अहम | how
+interrupt | बीच में टोकना | doing
+mobile | जो चल-फिर सके | how
+migration | एक जगह छोड़कर दूसरी जाना | idea
+interpret | मतलब समझाना | doing
+impression | मन पर छाप | idea
+moderate | न ज़्यादा न कम | how
+successor | बाद में जगह लेने वाला | thing
+milestone | मील का पत्थर | idea
+modest | घमंड न करने वाला | how
+involve | हिस्सा बनाना | doing
+observation | देखकर जानना | thing
+ore | कच्ची धातु | thing
+intervene | बीच-बचाव करना | doing
+mortal | जिसे मरना है | how
+mockery | मज़ाक उड़ाना | idea
+inflation | महँगाई | idea
+mutual | आपसी | how
+intimidate | डराना-धमकाना | doing
+justify | सही ठहराना | doing
+nasty | घटिया बर्ताव वाला | how
+morale | हौसला बना रहना | idea
+inspiration | प्रेरणा | idea
+intrude | बिना पूछे घुस आना | doing
+needy | ज़रूरतमंद | how
+peninsula | तीन ओर पानी वाली ज़मीन | thing
+packet | पुड़िया | thing
+negative | बुरी सोच वाला | how
+morality | सही-गलत की समझ | idea
+lament | विलाप करना | doing
+positive | अच्छी सोच वाला | how
+liberate | आज़ाद कराना | doing
+neutral | किसी का पक्ष न लेने वाला | how
+nobility | शराफ़त | idea
+intention | इरादा | idea
+notable | ध्यान देने लायक | how
+novelty | नयापन | idea
+linger | देर तक रुके रहना | doing
+manipulate | चालाकी से अपने हिसाब से चलाना | doing
+notorious | बदनाम | how
+investigation | जाँच-पड़ताल | idea
+meditate | ध्यान लगाना | doing
+obligation | मजबूरी वाला फ़र्ज़ | idea
+nutritious | ताकत देने वाला खाना | how
+manufacture | कारखाने में बनाना | doing
+obsolete | चलन से बाहर | how
+reformer | समाज सुधारक | thing
+obsession | धुन सवार होना | idea
+mingle | लोगों में घुलना-मिलना | doing
+occasional | कभी-कभार का | how
+judgement | निर्णय | idea
+memorize | रट लेना | doing
+pension | बुढ़ापे की तनख्वाह | thing
+odd | बेमेल | how
+phenomenon | कुदरत की घटना | thing
+ordeal | कठिन परीक्षा | idea
+offensive | बुरा लगने वाला | how
+mobilize | लोगों को एकजुट करना | doing
+paradise | जन्नत | idea
+optimistic | अच्छे की उम्मीद रखने वाला | how
+legacy | पीछे छोड़ी विरासत | idea
+mock | मज़ाक उड़ाना | doing
+modify | थोड़ा बदलाव करना | doing
+pessimistic | बुरे की ही सोचने वाला | how
+partition | बँटवारा | idea
+optional | अपनी मर्ज़ी वाला | how
+literature | किताबें और कविताएँ | idea
+navigate | जहाज़ का रास्ता तय करना | doing
+nurture | प्यार से पालना | doing
+oral | मुँह से बोला हुआ | how
+researcher | नई जानकारी खोजने वाला | thing
+patriotism | देशभक्ति | idea
+portrait | चेहरे का चित्र | thing
+outstanding | सबसे हटकर बढ़िया | how
+oblige | एहसान करना | doing
+overcast | बादलों से ढका | how
+notify | सूचना देना | doing
+peril | भारी खतरा | idea
+pupil | छात्र | thing
+longing | तड़प | idea
+overjoyed | खुशी से झूमता | how
+obscure | धुंधला कर देना | doing
+perseverance | लगातार लगे रहना | idea
+overweight | ज़्यादा वज़न वाला | how
+mercy | रहम | idea
+pale | पीला पड़ा हुआ | how
+orient | दिशा दिखाना | doing
+philosophy | जीवन के बारे में गहरी सोच | idea
+obstruct | रास्ता रोकना | doing
+partial | आधा-अधूरा | how
+proof | पक्का सबूत | thing
+plight | बुरी दशा | idea
+passive | चुपचाप सहने वाला | how
+outnumber | गिनती में ज़्यादा होना | doing
+occur | हो जाना | doing
+pathetic | तरस खाने लायक | how
+misfortune | बदकिस्मती | idea
+precaution | बचाव का पहले से उपाय | idea
+peculiar | अनोखे ढंग का | how
+overthrow | तख्ता पलटना | doing
+perishable | जल्दी खराब होने वाला | how
+precision | बिल्कुल ठीक-ठीक होना | idea
+oppress | ज़ुल्म करना | doing
+perpetual | लगातार चलने वाला | how
+modesty | सादगी | idea
+residue | बचा हुआ अंश | thing
+overwhelm | पूरी तरह दबा देना | doing
+scoundrel | बदमाश | thing
+ration | राशन | thing
+persistent | डटा रहने वाला | how
+prestige | रुतबा | idea
+pious | नेक और धार्मिक | how
+penetrate | अंदर तक घुसना | doing
+overflow | छलकना | doing
+movement | आंदोलन | idea
+priority | सबसे पहले का काम | idea
+potential | आगे कुछ बन सकने वाला | how
+perplex | सोच में डाल देना | doing
+privacy | अपनी निजी बात का हक | idea
+practical | असल में काम आने वाला | how
+negotiation | समझौते की बातचीत | idea
+perish | नष्ट हो जाना | doing
+precise | एकदम ठीक-ठीक | how
+proficiency | काम में माहिर होना | idea
+refrigerator | ठंडा रखने वाली मशीन | thing
+premature | समय से पहले का | how
+persecute | धर्म या जाति के लिए सताना | doing
+specialist | एक काम का माहिर | thing
+primary | सबसे पहला | how
+prophecy | भविष्यवाणी | idea
+plead | मिन्नत करना | doing
+nuisance | सिर दर्द वाली चीज़ | idea
+ponder | मन ही मन सोचना | doing
+primitive | आदिमानव के ज़माने का | how
+provocation | उकसावा | idea
+prominent | प्रमुख | how
+portray | तस्वीर खींचकर दिखाना | doing
+possess | पास में होना | doing
+prosperous | खुशहाल | how
+obedience | आज्ञा मानना | idea
+prudence | सूझबूझ | idea
+sediment | नीचे जमी मिट्टी | thing
+prudent | दूर की सोचने वाला | how
+presume | बिना जाने मान लेना | doing
+publicity | प्रचार | idea
+radiant | दमकता हुआ | how
+proceed | काम आगे बढ़ाना | doing
+reservoir | पानी का बड़ा भंडार | thing
+random | बिना किसी क्रम का | how
+occasion | खास मौका | idea
+prevail | आखिर में जीतना | doing
+pursuit | पीछा | idea
+rational | सोच-समझकर चलने वाला | how
+prohibit | सख़्त मना करना | doing
+rebellious | बागी स्वभाव का | how
+realization | गहरा एहसास | idea
+procure | इंतज़ाम करके लाना | doing
+toddler | चलना सीखता बच्चा | thing
+soot | कालिख | thing
+reckless | अंधाधुंध | how
+offence | जुर्म | idea
+resource | काम आने वाली चीज़ें | thing
+refreshing | ताज़गी देने वाला | how
+recognition | मिली हुई पहचान | idea
+prosper | फलना-फूलना | doing
+prolong | लंबा खींचना | doing
+relevant | बात से जुड़ा हुआ | how
+passion | जुनून | idea
+reconciliation | सुलह | idea
+reliable | जिस पर भरोसा हो | how
+propose | सुझाव रखना | doing
+reluctant | अनमना | how
+pursue | पीछे लगे रहना | doing
+refuge | पनाह | idea
+prosecute | मुकदमा चलाना | doing
+remarkable | गज़ब का | how
+perfection | बिना कमी का होना | idea
+quote | किसी की कही बात दोहराना | doing
+rehabilitation | फिर से बसाने का काम | idea
+remote | दूर-दराज़ का | how
+restless | बेकरार | how
+sculpture | पत्थर की मूर्तिकला | thing
+personality | इंसान का अंदाज़ और स्वभाव | idea
+ransack | सब उलट-पुलट कर लूटना | doing
+surgery | चीर-फाड़ वाला इलाज | thing
+restricted | जिस पर रोक हो | how
+reliance | किसी के भरोसे होना | idea
+rebuke | फटकार लगाना | doing
+ridiculous | हँसी उड़ाने लायक | how
+realize | एहसास होना | doing
+risky | खतरे वाला | how
+reluctance | आनाकानी | idea
+pity | तरस | idea
+tyrant | ज़ालिम राजा | thing
+recede | पीछे हटते जाना | doing
+robust | हट्टा-कट्टा | how
+repentance | तौबा | idea
+reconcile | सुलह करना | doing
+ruthless | निर्दयी | how
+resentment | मन की खटास | idea
+settlement | लोगों की बस्ती | thing
+recollect | दिमाग पर ज़ोर देकर याद करना | doing
+sacred | पावन | how
+possibility | हो सकने की बात | idea
+savage | बर्बर | how
+reflect | रोशनी लौटाना | doing
+resilience | गिरकर फिर उठने की ताकत | idea
+refine | साफ़ और शुद्ध करना | doing
+secure | महफ़ूज़ | how
+terrain | ज़मीन का रूप | thing
+resistance | डटकर विरोध | idea
+senior | बड़े पद वाला | how
+refute | गलत साबित करना | doing
+regulate | नियम से चलाना | doing
+prejudice | पहले से बनी राय | idea
+junior | छोटे पद वाला | how
+restraint | खुद पर काबू | idea
+sensitive | जल्दी दिल पर लेने वाला | how
+reinforce | और मज़बूत करना | doing
+procedure | काम करने का तरीका | idea
+rejoice | खुशी मनाना | doing
+significant | महत्वपूर्ण | how
+revelation | भेद का खुलना | idea
+veteran | पुराना अनुभवी | thing
+repel | दूर धकेलना | doing
+skilful | हुनरमंद | how
+shortcut | छोटा रास्ता | thing
+sober | होश वाला | how
+relieve | राहत देना | doing
+revival | फिर से ज़िंदा होना | idea
+solar | सूरज से जुड़ा | how
+prohibition | मनाही | idea
+repent | अपने किए पर तौबा करना | doing
+scandal | बदनामी वाला कांड | idea
+sophisticated | सभ्य और समझदार | how
+prosperity | खुशहाली | idea
+renounce | त्याग देना | doing
+replenish | फिर से भर देना | doing
+spacious | खुला-खुला | how
+scarcity | तंगी और कमी | idea
+spontaneous | बिना सोचे अपने आप होने वाला | how
+tornado | बवंडर | thing
+selfishness | खुदगर्ज़ी | idea
+reproach | उलाहना देना | doing
+static | रुका हुआ | how
+represent | की ओर से बोलना | doing
+quest | किसी चीज़ की तलाश | idea
+sterile | बिना कीटाणु वाला | how
+specimen | नमूना | thing
+wanderer | घुमक्कड़ | thing
+serenity | सुकून | idea
+stout | मोटा-तगड़ा | how
+restrain | काबू में रोकना | doing
+reaction | बदले में किया गया काम | idea
+stressful | तनाव भरा | how
+resent | बुरा मानना | doing
+simplicity | सादापन | idea
+stunning | होश उड़ाने वाला | how
+retain | अपने पास बनाए रखना | doing
+subsequent | इसके बाद का | how
+sincerity | दिल की सच्चाई | idea
+recovery | बीमारी के बाद ठीक होना | idea
+retrieve | खोई चीज़ वापस लाना | doing
+successful | कामयाब | how
+resign | इस्तीफ़ा देना | doing
+speculation | अटकल | idea
+stationery | लिखने-पढ़ने का सामान | thing
+sufficient | काफ़ी मात्रा में | how
+tremor | धरती का हल्का कंपन | thing
+superb | शानदार और बढ़िया | how
+revere | बहुत आदर करना | doing
+splendour | शानो-शौकत | idea
+refusal | इनकार | idea
+resolve | झगड़ा सुलझाना | doing
+superficial | ऊपर-ऊपर का | how
+revive | फिर से जान डालना | doing
+supreme | सबसे ऊँचा | how
+committee | समिति | thing
+starvation | भुखमरी | idea
+summit | पहाड़ की सबसे ऊँची जगह | thing
+suspicious | शक्की | how
+revolt | विद्रोह करना | doing
+remorse | पछतावा | idea
+restore | पहले जैसा करना | doing
+strategy | जीतने की योजना | idea
+swift | फुर्ती से भरा | how
+ridicule | खिल्ली उड़ाना | doing
+talkative | बातूनी | how
+submission | घुटने टेक देना | idea
+retire | नौकरी पूरी करके हटना | doing
+tedious | थकाऊ | how
+resemblance | शक्ल मिलना | idea
+suffering | तकलीफ़ | idea
+tender | कोमल दिल वाला | how
+rupture | झटके से फटना | doing
+tumour | गाँठ वाली बीमारी | thing
+terrific | ज़बरदस्त | how
+revolve | चक्कर लगाना | doing
+tactics | दाँव-पेच | idea
+revolution | क्रांति | idea
+thorough | पूरी बारीकी वाला | how
+shatter | चकनाचूर होना | doing
+textile | कपड़ा उद्योग का माल | thing
+minority | कम संख्या वाले लोग | thing
+timid | दब्बू | how
+tranquillity | शांत माहौल | idea
+simplify | सरल बनाना | doing
+seize | ज़ब्त करना | doing
+tough | कड़ा मुकाबला वाला | how
+rivalry | होड़ | idea
+toxic | ज़हर वाला | how
+transformation | कायापलट | idea
+soothe | दर्द कम करके सुकून देना | doing
+tragic | बहुत दुखद | how
+speculate | अटकल लगाना | doing
+vacuum | बिना हवा की जगह | thing
+transparency | कुछ न छिपाना | idea
+tranquil | शांत और सुकून भरा | how
+sarcasm | ताना | idea
+trench | खाई | thing
+treacherous | धोखेबाज़ | how
+stagger | लड़खड़ाना | doing
+treason | देशद्रोह | idea
+submit | काम जमा कराना | doing
+tremendous | गज़ब का बड़ा | how
+similarity | एक जैसा होना | idea
+trend | आजकल का चलन | idea
+strengthen | मज़बूत बनाना | doing
+trivial | मामूली-सी बात वाला | how
+tropical | गर्म इलाके का | how
+supervise | निगरानी करना | doing
+tribute | याद में दिया सम्मान | idea
+strive | जी-जान से कोशिश करना | doing
+unanimous | सबकी राय से | how
+procession | जुलूस | thing
+unbearable | जो सहा न जाए | how
+turmoil | उथल-पुथल | idea
+stability | टिकाव | idea
+sustain | टिकाए रखना | doing
+subdue | दबाकर काबू में करना | doing
+uncertain | जो पक्का न हो | how
+unfit | जो लायक न हो | how
+superstition | अंधविश्वास | idea
+tyranny | ज़ुल्म का राज | idea
+vacancy | खाली पद | thing
+summarize | कम शब्दों में बताना | doing
+universal | सब पर लागू | how
+vibration | कंपन | thing
+tempt | ललचाना | doing
+uncertainty | पक्का न होना | idea
+unusual | जो आम न हो | how
+temptation | लालच में आना | idea
+summon | हुक्म देकर बुलाना | doing
+uprising | विद्रोह | idea
+upset | नाराज़ और दुखी | how
+thrive | अच्छे से बढ़ना | doing
+surpass | पीछे छोड़ देना | doing
+urgent | बहुत ज़रूरी और तुरंत | how
+urbanization | शहरों का फैलना | idea
+vague | जो साफ़ न हो | how
+venue | कार्यक्रम की जगह | thing
+valid | जो माना जाए | how
+threat | धमकी | idea
+urgency | फ़ौरन करने की ज़रूरत | idea
+terminate | बीच में ही खत्म करना | doing
+torture | तड़पाना | doing
+vibrant | जोश और रंग से भरा | how
+whirlpool | भँवर | thing
+regiment | सेना की पलटन | thing
+vicious | खतरनाक स्वभाव का | how
+trespass | दूसरे की ज़मीन में घुसना | doing
+valour | शौर्य | idea
+tragedy | दुखद घटना | idea
+victorious | जीता हुआ | how
+transmit | संकेत भेजना | doing
+verdict | अदालत का फ़ैसला | idea
+vigilant | चौकस रहने वाला | how
+trigger | धमाका शुरू करना | doing
+workshop | मिस्त्री के काम की जगह | thing
+upbringing | परवरिश | idea
+vicinity | आस-पड़ोस | idea
+vigorous | पूरे ज़ोर वाला | how
+unveil | पर्दा हटाना | doing
+violent | मार-पीट करने वाला | how
+undergo | से गुज़रना | doing
+vital | जीने के लिए ज़रूरी | how
+urge | ज़ोर देकर कहना | doing
+vigour | दमखम | idea
+vanity | अपने पर इतराना | idea
+vivid | साफ़ और चमकदार | how
+violate | नियम तोड़ना | doing
+vitality | जान और फुर्ती | idea
+voluntary | अपनी इच्छा से किया | how
+clan | कुनबा | thing
+verify | सही होने की जाँच करना | doing
+vulnerable | जिसे आसानी से चोट पहुँचे | how
+vow | प्रण | idea
+wither | मुरझाना | doing
+watchful | नज़र रखने वाला | how
+virtue | अच्छा गुण | idea
+wildlife | जंगली जीव | thing
+witty | हाज़िरजवाब | how
+wail | ज़ोर-ज़ोर से रोना | doing
+willingness | तैयार होना | idea
+zone | तय किया हुआ इलाका | thing
+worthy | लायक | how
+zeal | जोश-ओ-खरोश | idea
+yearning | दिल की गहरी चाह | idea
+yield | उपज देना | doing
+yearn | तरसना | doing
+youthful | जवान दिखने वाला | how
